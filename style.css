@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body,
+html {
+    height: 100%;
+    width: 100%;
+    background-color: #F5F2F2;
+}
+
+aside {
+    margin: 1% 0 1% 1%;
+    height: 95%;
+    width: 15%;
+    background-color: white;
+    border: none;
+    border-radius: 1vw;
+    padding: 0.5%;
+    display: flex;
+    flex-direction: column;
+    gap: 3%;
+}
+
+.aside-1 {
+    height: 6%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1B98E033;
+    border-radius: 1vw;
+}
+
+.aside-2 {
+    height: 6%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1B98E033;
+    border-radius: 1vw;
+
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+nav {
+    height: 7%;
+    background-color: white;
+    width: 80%;
+    margin: 1.2% 0 1% 1%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1vh;
+    border: none;
+    border-radius: 1vw;
+}
+
+.search input {
+    height: 3.5vh;
+    width: 17vw;
+    border: none;
+    border-radius: 0.5vw;
+    padding-left: 8%;
+    background-color: #1B98E026;
+}
+
+#taskbtn{
+    padding: 0.5vw 1.7vw;
+    border-radius: 1.5VW;
+    background-color: #1B98E04D;
+}
+.parent{
+    margin-left: 1%;
+    display: flex;
+    flex-wrap: wrap;
+    /* flex-direction: column; */
+    gap: 1vw;
+}
+.box1 {
+    min-height: 40%;
+    width: 25%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1vw;
+    background-color: white;
+    border-radius: 5%;
+    box-shadow: 10px 10px 10px #1B98E04D;
+}
+
+.box1-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2%;
+    border-bottom: 1.5px solid #F5F2F2;
+}
+
+.box1 p {
+    padding-left: 3%;
+}
+
+.box1-btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2%;
+    height: 4vh;
+}
+
+.box1-btn button {
+    margin-bottom: 2%;
+    padding: 2% 5%;
+    border: none;
+    border-radius: 2vw;
+    background-color: #1B98E04D;
+
+}
+
+.f-1{
+    text-align: center;
+    display: inline-block;
+    padding: 0.5vh;
+    font-weight: 600;
+    border: 1px solid green;
+    background-color: #DDFFDD;
+    border-radius: 2vw;
+}
+.dummy{
+    text-align: center;
+    display: inline-block;
+    padding: 0.5vh;
+    font-weight: 600;
+    border: 1px solid red;
+    background-color: #FF6A6A;
+    border-radius: 2vw;
+}
+.form{
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.716);
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+form{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+#jobs,input,button{
+    padding: 10px;
+    outline: none;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+.form .top{
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+}
+.form .top>img{
+    width: 3vw;
+}
